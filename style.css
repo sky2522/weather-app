@@ -1,0 +1,113 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(120deg, #11998e, #38ef7d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* WEATHER CARD */
+.weather-container {
+    background: #ffffff;
+    width: 340px;
+    padding: 30px 26px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+/* TOP STRIP */
+.weather-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, #11998e, #38ef7d);
+    border-radius: 14px 14px 0 0;
+}
+
+/* INPUT AREA */
+.input-container {
+    display: flex;
+    margin-bottom: 22px;
+}
+
+#cityInput {
+    flex: 1;
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 8px 0 0 8px;
+    border: 1px solid #ddd;
+}
+
+#cityInput:focus {
+    outline: none;
+    border-color: #11998e;
+}
+
+/* BUTTON */
+#getWeatherBtn {
+    padding: 12px 16px;
+    border: none;
+    background: #11998e;
+    color: #fff;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+#getWeatherBtn:hover {
+    background: #0e7f76;
+}
+
+/* RESULT */
+.weather-result img {
+    width: 80px;
+    margin: 12px 0;
+}
+
+.weather-result h2 {
+    margin-bottom: 6px;
+    font-size: 18px;
+    color: #222;
+}
+
+.weather-result p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ERROR */
+.error {
+    color: #d32f2f;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    font-size: 13px;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.25);
+}
